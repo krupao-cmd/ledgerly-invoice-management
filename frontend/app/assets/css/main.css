@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Avenir Next", "SF Pro Text", system-ui, sans-serif;
+  --color-ink: #202a24;
+  --color-paper: #f3f0e8;
+  --color-cream: #fffdf8;
+  --color-brand: #24533d;
+  --color-brand-dark: #183c2b;
+  --color-accent: #e96f47;
+  --color-accent-dark: #c95230;
+}
+
+html {
+  background: var(--color-paper);
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  color: var(--color-ink);
+  background:
+    radial-gradient(circle at 3% 2%, rgb(233 111 71 / 10%), transparent 25rem),
+    radial-gradient(circle at 94% 12%, rgb(36 83 61 / 12%), transparent 30rem),
+    var(--color-paper);
+}
+
+::selection {
+  color: white;
+  background: var(--color-accent);
+}
+
+button,
+a,
+input,
+select {
+  outline-offset: 3px;
+}
+
+input[aria-invalid="true"],
+select[aria-invalid="true"] {
+  border-color: #e11d48;
+  background-color: #fff7f8;
+  box-shadow: 0 0 0 3px rgb(225 29 72 / 12%);
+}
+
+input[aria-invalid="true"]:focus,
+select[aria-invalid="true"]:focus {
+  border-color: #be123c;
+  box-shadow: 0 0 0 4px rgb(225 29 72 / 16%);
+}
+
+.soft-select {
+  appearance: none;
+  min-height: 3rem;
+  padding: 0.75rem 3rem 0.75rem 1rem;
+  color: var(--color-ink);
+  cursor: pointer;
+  background-color: white;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 20 20' fill='none'%3E%3Cpath d='m6 8 4 4 4-4' stroke='%2324533d' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 1rem center;
+  background-size: 1.25rem;
+  border: 1px solid rgb(32 42 36 / 14%);
+  border-radius: 0.875rem;
+  box-shadow: 0 6px 18px rgb(32 42 36 / 7%), inset 0 1px 0 rgb(255 255 255 / 90%);
+  transition: border-color 160ms ease, box-shadow 160ms ease, transform 160ms ease;
+}
+
+.soft-select:hover {
+  border-color: rgb(36 83 61 / 28%);
+  box-shadow: 0 8px 22px rgb(32 42 36 / 9%), inset 0 1px 0 rgb(255 255 255 / 90%);
+}
+
+.soft-select:focus {
+  outline: none;
+  border-color: var(--color-brand);
+  box-shadow: 0 0 0 4px rgb(36 83 61 / 10%), 0 8px 22px rgb(32 42 36 / 9%);
+}
+
+.soft-select--compact {
+  min-height: 2.625rem;
+  padding-block: 0.625rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  border-radius: 999px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
