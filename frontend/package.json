@@ -1,0 +1,24 @@
+{
+  "name": "ledgerly-invoice-frontend",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev --host 0.0.0.0",
+    "preview": "nuxt preview --host 0.0.0.0",
+    "typecheck": "nuxt typecheck"
+  },
+  "dependencies": {
+    "@vee-validate/zod": "^4.15.1",
+    "nuxt": "^4.0.0",
+    "vee-validate": "^4.15.1",
+    "vue": "^3.5.18",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.11",
+    "tailwindcss": "^4.1.11",
+    "typescript": "^5.8.3",
+    "vue-tsc": "^3.0.4"
+  }
+}
